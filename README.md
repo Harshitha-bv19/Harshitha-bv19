@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hi 👋, I'm Harshitha B V
 A passionate Java developer from India 🇮🇳
 
 
