@@ -1,7 +1,23 @@
-# Hi 👋, I'm Harshitha B V
-A passionate Java developer from India 🇮🇳
+<h1 align="center">Hi 👋, I'm Harshitha B V</h1>
+<h3 align="center">A passionate Java developer from India 🇮🇳</h3>
+<br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Harshitha-bv19&color=blue" alt="Profile Views" />
+</p>
+<ul>
+  <li>🔭 I’m currently focusing on <strong>Java Backend Development and Microservices</strong></li>
 
+  <li>🌱 I’m currently learning <strong>Microservices Architecture, System Design, Docker, and Kubernetes</strong></li>
 
+  <li>👨‍💻 I have 3 years of experience in <strong>Java Full Stack Development</strong></li>
+
+  <li>💻 All of my projects are available on
+    <a href="https://github.com/Harshitha-bv19">GitHub</a>
+  </li>
+
+  <li>💬 Ask me about <strong>Java, Spring Boot, REST APIs, Microservices, Angular, and PostgreSQL</strong></li>
+
+  <li>⚡ Experienced in building <strong>Scalable REST APIs, Backend Services, and Database Optimization</strong></li>
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/harshitha-b-v-aa407b211/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshithabeesu01@gmail.com) 
 
@@ -12,7 +28,6 @@ A passionate Java developer from India 🇮🇳
 ![](https://streak-stats.demolab.com/?user=Harshitha-bv19&theme=gruvbox&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Harshitha-bv19&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=Harshitha-bv19&icon=5&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
